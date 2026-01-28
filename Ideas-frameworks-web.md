@@ -9,6 +9,8 @@ cómo gestionar sesiones? (idea guardar con nombre, otra usar cookies)
 # servidor asociado a la BDD:
 - express (js) muy usado
 - gin-gonic (go) tiene ejemplos!
+- manual, con go, del estilo de los q hemos hecho, usando tcp o udp
+
 # BDD: 
 - mongoDB
 - sqLite
